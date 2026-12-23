@@ -37,7 +37,7 @@ dependencies:
   cupertino_icons: ^1.0.6
 
   procgen: any
-  google_fonts: ^6.2.1
+  google_fonts: ^6.3.3
 
   storybook_flutter:
     # TODO Move to standard release once 0.15+ is available

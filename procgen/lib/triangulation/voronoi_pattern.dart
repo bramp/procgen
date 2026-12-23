@@ -200,13 +200,13 @@ class VoronoiPattern {
   factory VoronoiPattern.poisson({
     required Random rng,
 
-    /// {@template PoissonPattern.width}
+    /// {@macro PoissonPattern.width}
     required double width,
 
-    /// {@template PoissonPattern.height}
+    /// {@macro PoissonPattern.height}
     required double height,
 
-    /// {@template PoissonPattern.distance}
+    /// {@macro PoissonPattern.distance}
     required double distance,
   }) {
     final seeds = PoissonPattern(
