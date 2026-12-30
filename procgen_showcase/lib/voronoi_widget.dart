@@ -59,10 +59,9 @@ class _VoronoiWidgetState extends State<VoronoiWidget> {
         GestureDetector(
           onTapUp: (details) {
             setState(() {
-              points.add(Point(
-                details.localPosition.dx,
-                details.localPosition.dy,
-              ));
+              points.add(
+                Point(details.localPosition.dx, details.localPosition.dy),
+              );
             });
           },
           child: VoronoiPatternWidget.fromMap(

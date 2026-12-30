@@ -22,13 +22,9 @@ class _PerlinWidgetState extends State<NoiseWidget> {
   @override
   Widget build(BuildContext context) {
     return CustomPaint(
-        painter: NoisePainter(
-          noise: widget.noise,
-        ),
-        child: SizedBox(
-          width: widget.width,
-          height: widget.height,
-        ));
+      painter: NoisePainter(noise: widget.noise),
+      child: SizedBox(width: widget.width, height: widget.height),
+    );
   }
 }
 
