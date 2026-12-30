@@ -4,8 +4,9 @@ import 'package:procgen/procgen.dart';
 
 extension PolylineExt on Polyline {
   Path toPath() {
-    final path = Path() //
-      ..moveTo(points[0].x, points[0].y);
+    final path =
+        Path() //
+          ..moveTo(points[0].x, points[0].y);
     for (int j = 1; j < points.length; j++) {
       path.lineTo(points[j].x, points[j].y);
     }
@@ -15,8 +16,9 @@ extension PolylineExt on Polyline {
 
 extension PolygonExt on Polygon {
   Path toPath() {
-    final path = Path() //
-      ..moveTo(points[0].x, points[0].y);
+    final path =
+        Path() //
+          ..moveTo(points[0].x, points[0].y);
 
     // Draw all the points except the last.
     for (int j = 1; j < points.length - 1; j++) {
@@ -37,44 +39,34 @@ extension PolygonExt on Polygon {
 }
 
 extension CanvasExt on Canvas {
-  drawPolygon(Polygon points, Paint paint) {
+  void drawPolygon(Polygon points, Paint paint) {
     // TODO I could use addPolygon here.
     drawPath(points.toPath(), paint);
   }
 
-  drawPolyline(Polyline points, Paint paint) {
+  void drawPolyline(Polyline points, Paint paint) {
     // TODO I could use addPolygon here.
     drawPath(points.toPath(), paint);
   }
 
-  drawDashedPolyline(
+  void drawDashedPolyline(
     Polyline poly,
     Paint paint, {
     required List<double> pattern,
   }) {
-    drawDashedShape(
-      poly.points,
-      paint,
-      closed: false,
-      pattern: pattern,
-    );
+    drawDashedShape(poly.points, paint, closed: false, pattern: pattern);
   }
 
-  drawDashedPolygon(
+  void drawDashedPolygon(
     Polygon poly,
     Paint paint, {
     required List<double> pattern,
   }) {
-    drawDashedShape(
-      poly.points,
-      paint,
-      closed: true,
-      pattern: pattern,
-    );
+    drawDashedShape(poly.points, paint, closed: true, pattern: pattern);
   }
 
   // TODO Check this works correctly
-  drawDashedShape(
+  void drawDashedShape(
     List<Point> poly,
     Paint paint, {
     bool closed = false,

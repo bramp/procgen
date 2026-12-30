@@ -60,9 +60,10 @@ class _PoissonPatternWidgetState extends State<PoissonPatternWidget>
         return CustomPaint(
           painter: PoissonPatternPainter(
             points: widget.pattern.points,
-            limit: ((widget.animate ? _controller.value : 1) *
-                    widget.pattern.points.length)
-                .toInt(),
+            limit:
+                ((widget.animate ? _controller.value : 1) *
+                        widget.pattern.points.length)
+                    .toInt(),
             distance: widget.drawRadius ? widget.pattern.distance : 0,
           ),
           child: child,
@@ -82,8 +83,11 @@ class PoissonPatternPainter extends CustomPainter {
   /// radius is drawn.
   final double distance;
 
-  PoissonPatternPainter(
-      {required this.points, this.limit = 2 ^ 31, this.distance = 0});
+  PoissonPatternPainter({
+    required this.points,
+    this.limit = 2 ^ 31,
+    this.distance = 0,
+  });
 
   @override
   void paint(Canvas canvas, Size size) {

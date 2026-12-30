@@ -13,10 +13,7 @@ extension KnobsBuilderExt on KnobsBuilder {
     required String text,
   }) {
     final oldValue = addKnob<String>(
-      Knob(
-        label: label,
-        knobValue: PlainTextKnobValue(text),
-      ),
+      Knob(label: label, knobValue: PlainTextKnobValue(text)),
     );
 
     // The text  itself is never changed by the knob, instead new values of text

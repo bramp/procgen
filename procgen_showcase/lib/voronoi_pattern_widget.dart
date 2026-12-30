@@ -80,10 +80,7 @@ class VoronoiPatternWidget extends StatelessWidget {
         polygons: polygons,
         triangles: triangles,
       ),
-      child: SizedBox(
-        width: width,
-        height: height,
-      ),
+      child: SizedBox(width: width, height: height),
     );
   }
 }
